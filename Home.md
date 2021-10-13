@@ -1,1 +1,13 @@
 Welcome to the Vinilos-App wiki!
+
+## Información del equipo
+### Integrantes
+
+| **Nombre**| **Correo**|
+|------------------------|------------------------------|
+| Cesar Orlando Andrade Saavedra | co.andrade86@uniandes.edu.co |
+| Wilson Beltrán Guevara  | w.beltran@uniandes.edu.co  |
+| Edgar Salamanca | ea.salamanca@uniandes.edu.co |
+| Laura Silva | lm.silvaa1@uniandes.edu.co |
+
+
