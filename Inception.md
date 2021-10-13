@@ -1,1 +1,1 @@
-EQUIPO :)
+* EQUIPO :)
