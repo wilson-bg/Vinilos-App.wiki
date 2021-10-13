@@ -1,4 +1,4 @@
-Welcome to the Vinilos-App wiki!
+Bienvenidos a la wiki de Vinilos-App!
 
 ## Información del equipo
 ### Integrantes
