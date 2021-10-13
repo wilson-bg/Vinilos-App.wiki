@@ -7,3 +7,5 @@
 ![Metodología](https://user-images.githubusercontent.com/78802542/137191081-26e9418b-8444-4844-b909-608a2f71b93e.PNG)
 
 ### _**Acuerdos**_ : 👍🏻
+
+![Acuerdos](https://user-images.githubusercontent.com/78802542/137191658-2f0ffb65-d1d6-4c45-a9e5-fa2cdbcb43f3.PNG)
