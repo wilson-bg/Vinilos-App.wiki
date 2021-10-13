@@ -1,1 +1,6 @@
 ### Backlog
+## Listado de Historias de Usuario
+
+| Identificador          | Nombre       | Descripción      | Responsable  |
+|------------------------|--------------|------------------|--------------|
+| [HU01](HU01)           | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |  |
