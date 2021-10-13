@@ -1,5 +1,6 @@
 #### [Inception](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception)
 * Equipo
+* Metodología
 * Backlog
 #### [Sprint 1](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-1)
 #### [Sprint 2](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2)
