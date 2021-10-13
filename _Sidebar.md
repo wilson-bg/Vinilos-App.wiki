@@ -1,4 +1,4 @@
-#### Inception
+#### [Inception](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception)
 * Backlog
 #### Sprint 1
 #### Sprint 2
