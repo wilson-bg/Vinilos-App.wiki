@@ -5,3 +5,5 @@
 ### _**Metodología**_ : 👍🏻
 
 ![Metodología](https://user-images.githubusercontent.com/78802542/137191081-26e9418b-8444-4844-b909-608a2f71b93e.PNG)
+
+### _**Acuerdos**_ : 👍🏻
