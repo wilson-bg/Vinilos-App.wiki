@@ -1,10 +1,4 @@
 ## Información del equipo
-
-|||
-|---|------------------------|
-|**Proyecto**|Vinilos|
-|||
-
 ### Integrantes
 
 | **Nombre**| **Correo**|
