@@ -1,7 +1,7 @@
 Bienvenidos a la wiki de Vinilos-App!
 
-## Información del equipo __````__
-### Integrantes
+## Información del equipo 👍🏻
+### _**INTEGRANTES**_ : 👍🏻 
 
 | **Nombre**| **Correo**|
 |------------------------|------------------------------|
