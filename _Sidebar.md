@@ -1,5 +1,5 @@
 #### [Inception](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception)
-* Equipo
+* [Equipo](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception#equipo--)
 * Metodología
 * Acuerdos
 * [Backlog](https://github.com/uniandes-miso/Vinilos-App/wiki/Backlog)
