@@ -3,6 +3,7 @@
 * [Metodología](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception#metodolog%C3%ADa--)
 * [Acuerdos](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception#metodolog%C3%ADa--)
 * [Contrato](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception#contrato----contrato-de-equipo)
+* [Seguimiento ](https://github.com/uniandes-miso/Vinilos-App/wiki/Inception#seguimiento--)
 * [Backlog](https://github.com/uniandes-miso/Vinilos-App/wiki/Backlog)
 #### [Sprint 1](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-1)
 #### [Sprint 2](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2)
