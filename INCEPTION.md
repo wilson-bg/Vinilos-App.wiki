@@ -12,5 +12,5 @@
 
 ### _**Contrato **_ : Se agrega el link al issue donde se encuentra el documento disponible para descargar. [Contrato](https://github.com/uniandes-miso/Vinilos-App/issues/6#issue-1025885975)
 
-### _**Seguimiento a reuniones **_ : 
+### _**Acuerdos**_ : 👍🏻
 [Acta Reunión Semana 1](https://github.com/uniandes-miso/Vinilos-App/files/7342600/ACTA.DE.REUNION.pdf)
