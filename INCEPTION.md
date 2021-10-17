@@ -13,4 +13,4 @@
 ### _**Contrato**_ : 👍🏻  [Contrato de equipo](https://github.com/uniandes-miso/Vinilos-App/files/7342585/ContratoTrabajo.xlsx)
 
 ### _**Seguimiento**_ : 👍🏻 
-* Semana 1:  [Acta Reunión Semana 1](https://github.com/uniandes-miso/Vinilos-App/files/7342600/ACTA.DE.REUNION.pdf)
+* Semana 1:  [Acta Reunión Semana 1](https://github.com/uniandes-miso/Vinilos-App/files/7358565/ACTA.DE.REUNION.pdf)
