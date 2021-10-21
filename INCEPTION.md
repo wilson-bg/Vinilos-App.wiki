@@ -14,3 +14,6 @@
 
 ### _**Seguimiento**_ : 👍🏻 
 * Semana 1:  [Acta Reunión Semana 1](https://github.com/uniandes-miso/Vinilos-App/files/7358565/ACTA.DE.REUNION.pdf)
+
+### _**Retrospectiva**_ : 👍🏻 
+(https://miro.com/app/board/o9J_lpceEBw=/?invite_link_id=109969581897)
