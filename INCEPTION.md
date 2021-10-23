@@ -17,3 +17,6 @@
 
 ### _**Retrospectiva**_ : 👍🏻 
 https://miro.com/app/board/o9J_lpceEBw=/?invite_link_id=109969581897
+
+### _**Planning Poker**_ : 👍🏻 
+https://uniandes-my.sharepoint.com/:v:/g/personal/lm_silvaa1_uniandes_edu_co/EfT9i1uBG1VCmPtGFkNDRScBDR-5EJwau6b4qjPEK462ZQ?e=eWItrV
