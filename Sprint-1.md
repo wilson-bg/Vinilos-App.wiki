@@ -1,3 +1,10 @@
-Welcome to the Vinilos-App wiki!
+### _**Historias Incluidas en el Sprint **_ : 👍🏻
 
 ![Historias de Usuario Sprint 1](https://user-images.githubusercontent.com/78802542/139779630-9107a988-f736-408c-9095-70337cb8af94.png)
+
+### _**Diseño arquitectónico **_ : 👍🏻
+
+
+### _** Estrategia de pruebas  **_ : 👍🏻
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW5ZRk7QRBFpxBeC1ZfFKgBofjtUjXb45IsQALwqOjlwg?e=0f4fOX
