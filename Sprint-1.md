@@ -8,3 +8,5 @@
 ### _** Estrategia de pruebas  **_ : 👍🏻
 
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW5ZRk7QRBFpxBeC1ZfFKgBofjtUjXb45IsQALwqOjlwg?e=0f4fOX
+
+### _** Resultados   **_ : 👍🏻
