@@ -10,7 +10,7 @@
 
 #### [Sprint 1](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-1)
 * [Historias Incluidas en el Sprint]()
-* [Seguimiento]()
+* [Seguimiento](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2#historias-incluidas-en-el-sprint--)
 * [Diseño arquitectónico]()
 * [Estrategia de pruebas]()
 * [Resultados de la estrategia de pruebas]()
