@@ -11,5 +11,6 @@
 #### [Sprint 1](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-1)
 * Historias Incluidas en el Sprint 
 * Diseño arquitectónico
+* Estrategia de pruebas
 #### [Sprint 2](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2)
 #### [Sprint 3](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3)
