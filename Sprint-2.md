@@ -5,3 +5,5 @@
 
 
 ### _** Estrategia de pruebas  **_ : 👍🏻
+
+### _**Retrospectiva**_ : 👍🏻 
