@@ -7,14 +7,14 @@
 
 
 
-### _**Diseño arquitectónico **_ : 👍🏻
+### _**Diseño arquitectónico**_ : 👍🏻
 
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/Ed71MeoEjWdOs56UvpMYbw4BWgY-cuP0f_4Hek9t5CfOwQ?e=KrqUD5
 
-### _** Estrategia de pruebas  **_ : 👍🏻
+### _**Estrategia de pruebas**_ : 👍🏻
 
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW5ZRk7QRBFpxBeC1ZfFKgBofjtUjXb45IsQALwqOjlwg?e=0f4fOX
 
-### _** Resultados de la estrategia de pruebas  **_ : 👍🏻
+### _**Resultados de la estrategia de pruebas**_ : 👍🏻
 
-### _** Retrospectiva **_ : 👍🏻
+### _**Retrospectiva**_ : 👍🏻
