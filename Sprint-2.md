@@ -16,5 +16,5 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4
 
 ### _**Resultado de pruebas**_ : 👍🏻
 
-### _**Retrospectiva**_ : 👍🏻 
+### _**Retrospectiva Sprint 2 **_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
