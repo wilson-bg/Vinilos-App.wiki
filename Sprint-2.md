@@ -1,5 +1,6 @@
 ### _**Historias Incluidas en el Sprint**_ : 👍🏻
 
+![Historias de Usuario Sprint 2](https://user-images.githubusercontent.com/78802542/141604554-f58bd4de-a2c3-4d6b-ba32-0fbb22fe394f.png)
 
 
 ### _**Seguimiento**_ : 👍🏻 
