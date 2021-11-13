@@ -14,7 +14,7 @@
 * [Diseño arquitectónico]()
 * [Estrategia de pruebas]()
 * [Resultados de la estrategia de pruebas]()
-* [Retrospectiva]()
+* [Retrospectiva](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-1#retrospectiva--)
 #### [Sprint 2](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2)
 * [Historias Incluidas en el Sprint](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-2#historias-incluidas-en-el-sprint--)
 * [Seguimiento]()
