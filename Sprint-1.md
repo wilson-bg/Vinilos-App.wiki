@@ -2,6 +2,11 @@
 
 ![Historias de Usuario Sprint 1](https://user-images.githubusercontent.com/78802542/139779630-9107a988-f736-408c-9095-70337cb8af94.png)
 
+### _**Seguimiento**_ : 👍🏻 
+* Semana 3 : [Acta Reunión Semana 3](https://github.com/uniandes-miso/Vinilos-App/files/7457470/ACTA.DE.REUNION.Semana3.pdf)
+
+
+
 ### _**Diseño arquitectónico **_ : 👍🏻
 
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/Ed71MeoEjWdOs56UvpMYbw4BWgY-cuP0f_4Hek9t5CfOwQ?e=KrqUD5
