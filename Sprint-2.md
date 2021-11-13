@@ -7,9 +7,9 @@
 * Semana 6 : [Acta Reunión Semana 3](https://github.com/uniandes-miso/Vinilos-App/files/7457470/ACTA.DE.REUNION.Semana3.pdf)
 
 
-### _**Diseño arquitectónico **_ : 👍🏻
+### _**Diseño arquitectónico**_ : 👍🏻
 
 
-### _** Estrategia de pruebas  **_ : 👍🏻
+### _** Estrategia de pruebas**_ : 👍🏻
 
 ### _**Retrospectiva**_ : 👍🏻 
