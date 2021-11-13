@@ -18,3 +18,4 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW
 ### _**Resultados de la estrategia de pruebas**_ : 👍🏻
 
 ### _**Retrospectiva**_ : 👍🏻
+https://miro.com/app/board/o9J_lj7Xg-s=/
