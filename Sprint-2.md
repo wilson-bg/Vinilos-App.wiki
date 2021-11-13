@@ -10,6 +10,6 @@
 ### _**Diseño arquitectónico**_ : 👍🏻
 
 
-### _** Estrategia de pruebas**_ : 👍🏻
+### _**Estrategia de pruebas**_ : 👍🏻
 
 ### _**Retrospectiva**_ : 👍🏻 
