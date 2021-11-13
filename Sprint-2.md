@@ -12,4 +12,4 @@
 
 ### _** Estrategia de pruebas  **_ : 👍🏻
 
-### _**Retrospectiva**_ : 👍🏻 
+### _** Retrospectiva **_ : 👍🏻 
