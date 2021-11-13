@@ -13,4 +13,4 @@
 ### _**Estrategia de pruebas**_ : 👍🏻
 
 ### _**Retrospectiva**_ : 👍🏻 
-https://miro.com/app/board/o9J_lj7Xg-s=/
+https://miro.com/app/board/o9J_lj7LK9E=/
