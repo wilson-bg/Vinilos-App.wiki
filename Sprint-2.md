@@ -1,4 +1,4 @@
-### _**Historias Incluidas en el Sprint **_ : 👍🏻
+### _**Historias Incluidas en el Sprint**_ : 👍🏻
 
 
 
@@ -12,4 +12,4 @@
 
 ### _** Estrategia de pruebas  **_ : 👍🏻
 
-### _** Retrospectiva **_ : 👍🏻 
+### _**Retrospectiva**_ : 👍🏻 
