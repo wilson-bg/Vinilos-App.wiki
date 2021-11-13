@@ -16,3 +16,5 @@ https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/Ed7
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW5ZRk7QRBFpxBeC1ZfFKgBofjtUjXb45IsQALwqOjlwg?e=0f4fOX
 
 ### _** Resultados de la estrategia de pruebas  **_ : 👍🏻
+
+### _** Retrospectiva **_ : 👍🏻
