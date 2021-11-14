@@ -4,8 +4,8 @@
 
 
 ### _**Seguimiento**_ : 👍🏻 
-* Semana 5 : [Acta Reunión Semana 3](https://github.com/uniandes-miso/Vinilos-App/files/7457470/ACTA.DE.REUNION.Semana3.pdf)
-* Semana 6 : [Acta Reunión Semana 3](https://github.com/uniandes-miso/Vinilos-App/files/7457470/ACTA.DE.REUNION.Semana3.pdf)
+* Semana 5 : [Acta Semana 5](https://github.com/uniandes-miso/Vinilos-App/files/7534668/ACTA.DE.REUNIONSemana5.pdf)
+* Semana 6 : 
 
 
 ### _**Diseño arquitectónico**_ : 👍🏻
