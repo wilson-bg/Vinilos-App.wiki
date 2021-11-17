@@ -9,7 +9,7 @@
 
 
 ### _**Diseño arquitectónico**_ : 👍🏻
-Archivo directo descarga : [Arquitectura Sp2](https://github.com/uniandes-miso/Vinilos-App/files/7554873/ArquitecturaSp2.pptx)
+Archivo directo descarga : [Arquitectura Sp2](https://github.com/uniandes-miso/Vinilos-App/files/7554926/ArquitecturaSp2.pptx)
 
 Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/EbIjzODz0gNCn1qGK3TJyb4BLT0C7Gs7bdpMfg9bHen3oQ?e=bJp56h
