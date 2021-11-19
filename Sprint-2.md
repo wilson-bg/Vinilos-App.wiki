@@ -7,6 +7,7 @@
 * Semana 5 : [Acta Semana 5](https://github.com/uniandes-miso/Vinilos-App/files/7534668/ACTA.DE.REUNIONSemana5.pdf)
 * Semana 6 : 
 
+### _**APK Con la entrega**_ : 👍🏻 
 
 ### _**Diseño arquitectónico**_ : 👍🏻
 Archivo directo descarga : [Arquitectura Sp2](https://github.com/uniandes-miso/Vinilos-App/files/7554926/ArquitecturaSp2.pptx)
@@ -24,3 +25,5 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4
 
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
+
+
