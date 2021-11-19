@@ -19,3 +19,5 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ETW
 
 ### _**Retrospectiva**_ : 👍🏻
 https://miro.com/app/board/o9J_lj7Xg-s=/
+
+### _**Reflexion**_ : 👍🏻
