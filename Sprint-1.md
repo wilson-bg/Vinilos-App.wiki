@@ -22,4 +22,4 @@ https://miro.com/app/board/o9J_lj7Xg-s=/
 
 ### _**Reflexion**_ : 👍🏻
 
-https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/Ef6VxAbEO69Et8eqWjAzvkYBUBECTDEArvXAbJJWClxo5A?e=U4I5kx
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/Ef6VxAbEO69Et8eqWjAzvkYBUBECTDEArvXAbJJWClxo5A?e=HbbeSS
