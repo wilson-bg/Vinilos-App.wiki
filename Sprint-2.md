@@ -24,8 +24,10 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4
 ### _**Resultado de pruebas**_ : 👍🏻
 
 ### _**Reporte del perfilamiento de la App**_ : 👍🏻
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EckM0l2I8FRJqpHBHFC3ltEBdQiJGngekLALpssfxrYHgA?e=mFk6cc
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EU7kz7NwjbBMmesP4pAVNzoBnd5lHL9D8mSLqxBRv63SkA?e=qxP0bb
 
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
