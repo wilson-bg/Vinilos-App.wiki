@@ -10,7 +10,7 @@
 ### _**APK Con la entrega**_ : 👍🏻 
 
 ### _**Diseño arquitectónico**_ : 👍🏻
-Archivo directo descarga : [Arquitectura Sp2](https://github.com/uniandes-miso/Vinilos-App/files/7575811/ArquitecturaSp2.1.pptx)
+Archivo directo descarga :  ![https://github.com/uniandes-miso/Vinilos-App/files/7575811/ArquitecturaSp2.1.pptx](Arquitectura Sprint 2)
 
 Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/EbIjzODz0gNCn1qGK3TJyb4BLT0C7Gs7bdpMfg9bHen3oQ?e=bJp56h
