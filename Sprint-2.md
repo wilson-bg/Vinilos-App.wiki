@@ -5,7 +5,7 @@
 
 ### _**Seguimiento**_ : 👍🏻 
 * Semana 5 : [Acta Semana 5](https://github.com/uniandes-miso/Vinilos-App/files/7534668/ACTA.DE.REUNIONSemana5.pdf)
-* Semana 6 : [[Acta Semana 6](https://github.com/uniandes-miso/Vinilos-App/files/7575759/ACTA.DE.REUNIONSemana6.pdf)
+* Semana 6 : [Acta Semana 6](https://github.com/uniandes-miso/Vinilos-App/files/7575759/ACTA.DE.REUNIONSemana6.pdf)
 
 ### _**APK Con la entrega**_ : 👍🏻 
 
