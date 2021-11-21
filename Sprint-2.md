@@ -8,6 +8,7 @@
 * Semana 6 : [Acta Semana 6](https://github.com/uniandes-miso/Vinilos-App/files/7575759/ACTA.DE.REUNIONSemana6.pdf)
 
 ### _**APK Con la entrega**_ : 👍🏻 
+[Apk](https://drive.google.com/file/d/14qTBEGqsNmqXZwhJC-E3fZ7ZSb9sBXcw/view?usp=sharing)
 
 ### _**Diseño arquitectónico**_ : 👍🏻
 Archivo directo descarga : [Arq sprint 2](https://github.com/uniandes-miso/Vinilos-App/files/7575815/ArquitecturaSp2.pptx)
