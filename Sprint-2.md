@@ -16,7 +16,7 @@ Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/EbIjzODz0gNCn1qGK3TJyb4BLT0C7Gs7bdpMfg9bHen3oQ?e=bJp56h
 
 ### _**Estrategia de pruebas**_ : 👍🏻
-Archivo directo descarga : [Estrategia de pruebas sprint 2](https://github.com/uniandes-miso/Vinilos-App/files/7536099/Estrategia_Pruebas_Sprint2.docx)
+Archivo directo descarga : [Estrategia de pruebas sprint 2](https://github.com/uniandes-miso/Vinilos-App/files/7575817/Estrategia_Pruebas_Sprint2.1.docx)
 
 Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4LEjcVeYNPh_6tynHM6ygBzq51jH9bfA6rx2iBPjrl-w?e=TOiwin
