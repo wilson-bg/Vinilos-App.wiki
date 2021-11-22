@@ -23,6 +23,8 @@ Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4LEjcVeYNPh_6tynHM6ygBzq51jH9bfA6rx2iBPjrl-w?e=TOiwin
 
 ### _**Resultado de pruebas**_ : 👍🏻
+Archivo directo descarga : [Resultado de pruebas](https://github.com/uniandes-miso/Vinilos-App/files/7578124/Restultados.de.pruebas.sprint.2.docx)
+
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EaSqbHc0UDtOh_mKv8IFw3AB8KMrR9VsnOqa8jCRVN12tQ?e=lhV1xU
 
 ### _**Reporte del perfilamiento de la App**_ : 👍🏻
