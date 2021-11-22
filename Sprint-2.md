@@ -23,6 +23,7 @@ Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4LEjcVeYNPh_6tynHM6ygBzq51jH9bfA6rx2iBPjrl-w?e=TOiwin
 
 ### _**Resultado de pruebas**_ : 👍🏻
+https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EaSqbHc0UDtOh_mKv8IFw3AB8KMrR9VsnOqa8jCRVN12tQ?e=lhV1xU
 
 ### _**Reporte del perfilamiento de la App**_ : 👍🏻
 https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EckM0l2I8FRJqpHBHFC3ltEBdQiJGngekLALpssfxrYHgA?e=mFk6cc
