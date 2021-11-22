@@ -26,6 +26,8 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ES4
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EaSqbHc0UDtOh_mKv8IFw3AB8KMrR9VsnOqa8jCRVN12tQ?e=lhV1xU
 
 ### _**Reporte del perfilamiento de la App**_ : 👍🏻
+Archivo directo descarga : [Perfilamiento](https://github.com/uniandes-miso/Vinilos-App/files/7578076/Perfilamiento.docx)
+
 https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EckM0l2I8FRJqpHBHFC3ltEBdQiJGngekLALpssfxrYHgA?e=mFk6cc
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
