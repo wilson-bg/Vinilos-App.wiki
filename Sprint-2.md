@@ -30,6 +30,7 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/E
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
 Archivo directo descarga : [microoptimizaciones](https://github.com/uniandes-miso/Vinilos-App/files/7578075/Microoptimizaciones.docx)
+
 https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EU7kz7NwjbBMmesP4pAVNzoBnd5lHL9D8mSLqxBRv63SkA?e=qxP0bb
 
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
