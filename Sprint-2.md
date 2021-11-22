@@ -35,3 +35,4 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/E
 https://miro.com/app/board/o9J_lj7LK9E=/
 
 ### _**Velocidad**_ : 👍🏻 
+![iteracion2](https://user-images.githubusercontent.com/88869036/142796256-b6729e49-6eab-4dc5-ab75-3cdb6d0af09d.png)
