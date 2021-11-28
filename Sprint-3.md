@@ -4,7 +4,7 @@
 
 
 ### _**Seguimiento**_ : 👍🏻 
-* Semana 7 : [Acta Semana 7]()
+* Semana 7 : [Acta Semana 7](https://github.com/uniandes-miso/Vinilos-App/files/7612730/ACTA.DE.REUNIONSemana7.pdf)
 * Semana 8 : [Acta Semana 8]()
 
 ### _**APK Con la entrega**_ : 👍🏻 
