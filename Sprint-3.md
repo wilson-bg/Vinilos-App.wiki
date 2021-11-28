@@ -14,9 +14,10 @@
 Archivo directo descarga : [Arq sprint 3]()
 
 Link documento compartido - Dominio Uniandes
+https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/ETI4WrddsFVHtmU3BYsAPNgBQ66ZsANtxvPSLa56jfOArA?e=mV4UZf
 
 ### _**Estrategia de pruebas**_ : 👍🏻
-Archivo directo descarga : [Estrategia de pruebas Sprint 2]()
+Archivo directo descarga : [Estrategia de pruebas Sprint 3]()
 
 Link documento compartido - Dominio Uniandes
 
