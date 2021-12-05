@@ -11,7 +11,7 @@
 [Apk]()
 
 ### _**Diseño arquitectónico**_ : 👍🏻
-Archivo directo descarga : [Arq sprint 3]()
+Archivo directo descarga : [Arq sprint 3](https://github.com/uniandes-miso/Vinilos-App/files/7655836/ArquitecturaSp3.pdf)
 
 Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/ETI4WrddsFVHtmU3BYsAPNgBQ66ZsANtxvPSLa56jfOArA?e=mV4UZf
