@@ -45,6 +45,13 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/E
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
 
+### _**Reflexión de accesibilidad **_ : 👍🏻 
+
+Archivo directo descarga : 
+
+Link documento compartido - Dominio Uniandes : 
+
+
 ### _**Reflexión de estimación iteración 2**_ : 👍🏻 
 
 Archivo directo descarga : [ReflexionDeEstimacion](https://github.com/uniandes-miso/Vinilos-App/files/7658011/Reflexion.de.las.estimaciones.pdf)
