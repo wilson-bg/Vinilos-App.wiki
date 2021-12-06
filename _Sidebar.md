@@ -29,7 +29,7 @@
 #### [Sprint 3](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3)
 * [Historias Incluidas en el Sprint](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#historias-incluidas-en-el-sprint--)
 * [Seguimiento](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#Seguimiento--)
-* [Diseño arquitectónico](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#historias-incluidas-en-el-sprint--)
+* [Diseño arquitectónico](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#diseño-arquitectónico--)
 * [Estrategia de pruebas](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#estrategia-de-pruebas--)
 * [Resultados de la estrategia de pruebas](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#resultado-de-pruebas---)
 * [Retrospectiva](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#retrospectiva-sprint-2--)
