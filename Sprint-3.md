@@ -50,6 +50,7 @@ https://miro.com/app/board/o9J_lj7LK9E=/
 Archivo directo descarga : 
 
 Link documento compartido - Dominio Uniandes : 
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EUDk9goZEF5GtmB3uJ21LxABsoqMolhwjYvQaOSX2IPZBQ?e=X3cxd2
 
 
 ### _**Reflexión de estimación iteración 2**_ : 👍🏻 
