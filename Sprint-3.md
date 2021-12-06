@@ -36,7 +36,7 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/E
 
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
-Archivo directo descarga : [microoptimizaciones]()
+Archivo directo descarga : [microoptimizaciones](https://github.com/uniandes-miso/Vinilos-App/files/7658090/Microoptimizaciones.pdf)
 
 Link documento compartido - Dominio Uniandes
 
