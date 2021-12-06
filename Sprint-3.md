@@ -8,7 +8,7 @@
 * Semana 8 : [Acta Semana 8](https://github.com/uniandes-miso/Vinilos-App/files/7657056/ACTA.DE.REUNIONSemana8.pdf)
 
 ### _**APK Con la entrega**_ : 👍🏻 
-[Apk]()
+[Apk](https://github.com/uniandes-miso/Vinilos-App/releases/tag/v3.0.0)
 
 ### _**Diseño arquitectónico**_ : 👍🏻
 Archivo directo descarga : [Arq sprint 3](https://github.com/uniandes-miso/Vinilos-App/files/7655836/ArquitecturaSp3.pdf)
