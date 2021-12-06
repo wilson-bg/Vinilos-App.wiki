@@ -30,7 +30,9 @@ Link documento compartido - Dominio Uniandes:
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/ERdGBpMBRVNKpmbkM9zmpbwB6p6vffAzjaFS5moJ0f5hnw?e=rUQw8b
 
 ### _**Reporte del perfilamiento de la App**_ : 👍🏻
-Archivo directo descarga : [Perfilamiento]()
+Archivo directo descarga : [Perfilamiento](https://github.com/uniandes-miso/Vinilos-App/files/7578076/Perfilamiento.docx)
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EckM0l2I8FRJqpHBHFC3ltEBdQiJGngekLALpssfxrYHgA?e=mFk6cc
 
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
