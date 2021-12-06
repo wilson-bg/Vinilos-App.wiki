@@ -33,7 +33,8 @@ Archivo directo descarga : [Perfilamiento]()
 
 ### _**Informe detallado de las microoptimizaciones**_ : 👍🏻
 Archivo directo descarga : [microoptimizaciones]()
-
+Link documento compartido - Dominio Uniandes
+https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EU7kz7NwjbBMmesP4pAVNzoBnd5lHL9D8mSLqxBRv63SkA?e=CR2z12
 
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
