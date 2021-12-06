@@ -45,7 +45,9 @@ https://miro.com/app/board/o9J_lj7LK9E=/
 
 ### _**Reflexión de estimación iteración 2**_ : 👍🏻 
 
+Archivo directo descarga : [ReflexionDeEstimacion](https://github.com/uniandes-miso/Vinilos-App/files/7658011/Reflexion.de.las.estimaciones.pdf)
 
+Link documento compartido - Dominio Uniandes
 https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EbHX_HrWo3hHtiIGnW0xPzsBrRfqoQWSFA2JcDanTq9mNA?e=evFHsD
 
 ### _**Velocidad**_ : 👍🏻 
