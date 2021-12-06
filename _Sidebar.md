@@ -32,5 +32,8 @@
 * [Diseño arquitectónico](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#diseño-arquitectónico--)
 * [Estrategia de pruebas](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#estrategia-de-pruebas--)
 * [Resultados de la estrategia de pruebas](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#resultado-de-pruebas---)
+* [Reporte del perfilamiento de la App](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#historias-incluidas-en-el-sprint--)
+* [Informe detallado de las microoptimizaciones](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#historias-incluidas-en-el-sprint--)
+* [Accesibilidad](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#accesibilida--)
 * [Retrospectiva](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#retrospectiva-sprint-2--)
 * [Velocidad](https://github.com/uniandes-miso/Vinilos-App/wiki/Sprint-3#velocidad--)
