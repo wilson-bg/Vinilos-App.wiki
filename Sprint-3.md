@@ -43,5 +43,10 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/E
 ### _**Retrospectiva Sprint 2**_ : 👍🏻 
 https://miro.com/app/board/o9J_lj7LK9E=/
 
+### _**Reflexión de estimación iteración 2**_ : 👍🏻 
+
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EbHX_HrWo3hHtiIGnW0xPzsBrRfqoQWSFA2JcDanTq9mNA?e=evFHsD
+
 ### _**Velocidad**_ : 👍🏻 
 ![iteracion3](https://user-images.githubusercontent.com/78802542/144787011-518959ac-36ce-4312-b92e-07eeec820808.png)
