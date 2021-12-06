@@ -47,7 +47,7 @@ https://miro.com/app/board/o9J_lj7LK9E=/
 
 ### _**Reflexión de accesibilidad**_ : 👍🏻 
 
-Archivo directo descarga : 
+Archivo directo descarga : [ReflexionDeAccesibilidad](https://github.com/uniandes-miso/Vinilos-App/files/7658131/Accesibilidad.pdf)
 
 Link documento compartido - Dominio Uniandes : 
 https://uniandes-my.sharepoint.com/:w:/g/personal/ea_salamanca_uniandes_edu_co/EUDk9goZEF5GtmB3uJ21LxABsoqMolhwjYvQaOSX2IPZBQ?e=X3cxd2
